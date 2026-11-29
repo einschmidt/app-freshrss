@@ -8,4 +8,4 @@
 # Execute PHP-FPM
 bashio::log.info "Starting php-fpm...."
 
-exec php-fpm83 -R --nodaemonize
+exec php-fpm84 -R --nodaemonize
