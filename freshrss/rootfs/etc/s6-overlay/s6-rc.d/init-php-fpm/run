@@ -13,7 +13,7 @@
 #         -template /etc/php81/templates/php-fpm.gtpl \
 #         -out /etc/php81/php-fpm.d/ingress.conf
 # Generate direct access configuration, if enabled.
-if bashio::var.has_value "$(bashio::addon.port 80)"; then
+if bashio::var.has_value "$(bashio::app.port 80)"; then
     bashio::var.json \
         name "www" \
         port "^9001" \
