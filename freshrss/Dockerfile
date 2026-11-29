@@ -18,11 +18,11 @@ RUN \
     && apk add --no-cache \
         tzdata=2026f-r0 \
         nginx=1.30.8-r0 \
-        php83 php83-curl php83-gmp php83-intl php83-mbstring php83-xml php83-zip \
-        php83-ctype php83-dom php83-fileinfo php83-iconv php83-json php83-opcache \
-        php83-openssl php83-phar php83-session php83-simplexml php83-xmlreader \
-        php83-xmlwriter php83-tokenizer php83-zlib php83-fpm \
-        php83-pdo_sqlite php83-pdo_mysql php83-pdo_pgsql \
+        php84 php84-curl php84-gmp php84-intl php84-mbstring php84-xml php84-zip \
+        php84-ctype php84-dom php84-fileinfo php84-iconv php84-json php84-opcache \
+        php84-openssl php84-phar php84-session php84-simplexml php84-xmlreader \
+        php84-xmlwriter php84-tokenizer php84-zlib php84-fpm \
+        php84-pdo_sqlite php84-pdo_mysql php84-pdo_pgsql \
     \
     && git clone --branch "$FRESHRSS_VERSION" --depth=1 \
         "https://github.com/FreshRSS/FreshRSS.git" /usr/share/freshrss \
