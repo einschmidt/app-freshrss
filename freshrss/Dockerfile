@@ -17,7 +17,7 @@ RUN \
     \
     && apk add --no-cache \
         tzdata=2026f-r0 \
-        nginx=1.30.8-r1 \
+        nginx=1.30.8-r2 \
         php84 php84-curl php84-gmp php84-intl php84-mbstring php84-xml php84-zip \
         php84-ctype php84-dom php84-fileinfo php84-iconv php84-json php84-opcache \
         php84-openssl php84-phar php84-session php84-simplexml php84-xmlreader \
